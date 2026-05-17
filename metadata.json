@@ -1,0 +1,6 @@
+{
+  "name": "alin.cosmetic_",
+  "description": "Эң заманбап жана креативдүү косметика дүкөнү. Жогорку сапаттагы каражаттар жана жасалма интеллекттин жардамы менен териге кам көрүү.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
